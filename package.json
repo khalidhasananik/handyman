@@ -1,0 +1,33 @@
+{
+  "name": "neighborhood-handyman",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run watch",
+    "dev:client": "cd client && cross-env NODE_OPTIONS=--openssl-legacy-provider npm start",
+    "install": "cd server && npm i && cd ../client && npm i",
+    "seed": "cd server && npm run seed",
+    "build": "cd client && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spfave/neighborhood-handyman.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/spfave/neighborhood-handyman/issues"
+  },
+  "homepage": "https://github.com/spfave/neighborhood-handyman#readme",
+  "devDependencies": {
+    "concurrently": "^6.2.0",
+    "cross-env": "^10.0.0",
+    "eslint": "^7.31.0",
+    "eslint-config-prettier": "^8.3.0",
+    "prettier": "^2.3.2"
+  }
+}
